@@ -7,9 +7,11 @@
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── img-edit/
 ├── photo_tool/
+├── README.md
 ```
 
 ## 运行
